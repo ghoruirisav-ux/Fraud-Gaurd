@@ -1,0 +1,352 @@
+
+/* =====================================================
+   FRAUDGUARD - COMPLETE DARK BLUE THEME
+   Compatible with Streamlit 1.68.0
+   ===================================================== */
+
+
+/* =======================
+   1. COLOR VARIABLES
+   ======================= */
+
+:root {
+    --bg: #080d18;
+    --panel: #101e35;
+    --input: #111c2e;
+    --blue: #075985;
+    --blue-hover: #0284c7;
+    --cyan: #06b6d4;
+    --accent: #38bdf8;
+    --text: #dbeafe;
+    --muted: #94a3b8;
+    --border: #2563eb;
+}
+
+
+/* =======================
+   2. MAIN APPLICATION
+   ======================= */
+
+.stApp {
+    background: var(--bg) !important;
+    color: var(--text) !important;
+}
+
+[data-testid="stAppViewContainer"] {
+    background: var(--bg) !important;
+}
+
+[data-testid="stMain"] {
+    background: var(--bg) !important;
+}
+
+[data-testid="stMainBlockContainer"] {
+    max-width: 1400px !important;
+    padding: 2rem !important;
+}
+
+
+/* =======================
+   3. HEADINGS AND TEXT
+   ======================= */
+
+h1, h2, h3, h4 {
+    color: var(--accent) !important;
+}
+
+p, label,
+[data-testid="stWidgetLabel"],
+[data-testid="stMarkdownContainer"] {
+    color: var(--text);
+}
+
+small {
+    color: var(--muted) !important;
+}
+
+
+/* =======================
+   4. FRAUDGUARD HEADER
+   ======================= */
+
+.fraud-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--cyan);
+
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+.fraud-header h1 {
+    color: var(--accent) !important;
+    margin: 0 !important;
+}
+
+.fraud-header p {
+    color: var(--muted) !important;
+}
+
+
+/* =======================
+   5. TEXT INPUT FIELDS
+   ======================= */
+
+/* Text input outer container */
+div[data-testid="stTextInput"] div[data-baseweb="input"] > div {
+    background-color: var(--input) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+/* Text input itself */
+div[data-testid="stTextInput"] input {
+    background-color: transparent !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+/* Placeholder */
+div[data-testid="stTextInput"] input::placeholder {
+    color: var(--muted) !important;
+    opacity: 1;
+}
+
+/* Focus */
+div[data-testid="stTextInput"] div[data-baseweb="input"]:focus-within > div {
+    border-color: var(--cyan) !important;
+    box-shadow: 0 0 0 1px var(--cyan) !important;
+}
+
+
+/* =======================
+   6. TEXT AREAS
+   ======================= */
+
+div[data-testid="stTextArea"] div[data-baseweb="textarea"] {
+    background-color: var(--input) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+div[data-testid="stTextArea"] textarea {
+    background-color: transparent !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+div[data-testid="stTextArea"] textarea::placeholder {
+    color: var(--muted) !important;
+    opacity: 1;
+}
+
+div[data-testid="stTextArea"] div[data-baseweb="textarea"]:focus-within {
+    border-color: var(--cyan) !important;
+    box-shadow: 0 0 0 1px var(--cyan) !important;
+}
+
+
+/* =======================
+   7. BUTTONS
+   ======================= */
+
+/* Only application buttons, not Deploy/menu buttons */
+div[data-testid="stButton"] > button {
+    background-color: var(--blue) !important;
+    color: white !important;
+
+    border: 1px solid var(--cyan) !important;
+    border-radius: 0 !important;
+
+    font-weight: 600 !important;
+    min-height: 42px;
+    box-shadow: none !important;
+}
+
+/* Button hover */
+div[data-testid="stButton"] > button:hover {
+    background-color: var(--blue-hover) !important;
+    color: white !important;
+    border-color: var(--cyan) !important;
+}
+
+/* Button focus */
+div[data-testid="stButton"] > button:focus {
+    box-shadow: 0 0 0 2px var(--cyan) !important;
+}
+
+
+/* =======================
+   8. TABS
+   ======================= */
+
+[data-testid="stTabs"] [role="tablist"] {
+    border-bottom: 1px solid #26364f !important;
+    gap: 10px;
+}
+
+[data-testid="stTabs"] button[role="tab"] {
+    color: var(--muted) !important;
+    background: transparent !important;
+    border-radius: 0 !important;
+    padding: 10px 12px !important;
+}
+
+[data-testid="stTabs"] button[role="tab"]:hover {
+    color: var(--accent) !important;
+}
+
+[data-testid="stTabs"] button[role="tab"][aria-selected="true"] {
+    color: var(--accent) !important;
+    border-bottom: 3px solid var(--cyan) !important;
+}
+
+
+/* =======================
+   9. METRICS
+   ======================= */
+
+[data-testid="stMetric"] {
+    background: var(--panel) !important;
+    border: 1px solid var(--border) !important;
+    border-left: 4px solid var(--cyan) !important;
+
+    padding: 18px !important;
+    border-radius: 0 !important;
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--muted) !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--accent) !important;
+}
+
+[data-testid="stMetricDelta"] {
+    color: var(--text) !important;
+}
+
+
+/* =======================
+   10. EXPANDERS
+   ======================= */
+
+[data-testid="stExpander"] {
+    background: var(--panel) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 0 !important;
+}
+
+[data-testid="stExpander"] summary {
+    color: var(--text) !important;
+}
+
+[data-testid="stExpander"] summary:hover {
+    color: var(--accent) !important;
+}
+
+
+/* =======================
+   11. FILE UPLOADER
+   ======================= */
+
+[data-testid="stFileUploader"] {
+    background: var(--panel) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 0 !important;
+    padding: 15px !important;
+}
+
+[data-testid="stFileUploaderDropzone"] {
+    background: var(--input) !important;
+    border: 1px dashed var(--cyan) !important;
+    border-radius: 0 !important;
+}
+
+[data-testid="stFileUploaderDropzone"] button {
+    border-radius: 0 !important;
+}
+
+
+/* =======================
+   12. SELECT BOXES
+   ======================= */
+
+div[data-testid="stSelectbox"] div[data-baseweb="select"] > div {
+    background: var(--input) !important;
+    color: white !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 0 !important;
+}
+
+
+/* =======================
+   13. PROGRESS BAR
+   ======================= */
+
+[data-testid="stProgressBar"] {
+    background: var(--panel) !important;
+}
+
+[data-testid="stProgressBar"] > div > div {
+    background: var(--cyan) !important;
+}
+
+
+/* =======================
+   14. CODE AND REPORT BLOCKS
+   ======================= */
+
+[data-testid="stCode"],
+.stCodeBlock {
+    background: var(--panel) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 0 !important;
+}
+
+pre, code {
+    color: var(--text) !important;
+}
+
+
+/* =======================
+   15. DIVIDERS
+   ======================= */
+
+hr {
+    border-color: #26364f !important;
+}
+
+
+/* =======================
+   16. RESPONSIVE DESIGN
+   ======================= */
+
+@media (max-width: 768px) {
+
+    [data-testid="stMainBlockContainer"] {
+        padding: 1rem !important;
+    }
+
+    .fraud-header {
+        padding: 15px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    [data-testid="stTabs"] button[role="tab"] {
+        padding: 8px 6px !important;
+    }
+}

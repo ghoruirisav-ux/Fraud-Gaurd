@@ -1,0 +1,9 @@
+scikit-learn>=1.3
+joblib
+numpy
+pandas
+pillow
+opencv-python-headless
+pytesseract
+phonenumbers
+streamlit
